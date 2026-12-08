@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/farhad-abedinzadeh/">LinkedIn</a> ·
-  <a href="https://sites.google.com/view/farhaadabedinzadeh">Website</a> ·
+  <a href="https://farhadabedinzadeh.github.io">Website</a> ·
   <a href="https://www.mathworks.com/matlabcentral/profile/authors/21946621">MATLAB File Exchange</a> ·
   <a href="mailto:farhaad.abedinzade@gmail.com">Email</a>
 </p>
